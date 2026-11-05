@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nexus <sub>(Pjay)</sub></h1>
+<h1 align="center">Hi 👋, I'm Joshua <sub>Xavierdev</sub></h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D1FF&center=true&vCenter=true&width=600&lines=Freelance+Web+Developer;CS+Student+%40+Redeemer's+University;Building+for+Nigerian+Businesses" alt="Typing SVG" />
