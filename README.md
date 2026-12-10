@@ -10,7 +10,7 @@
 
 🌱 Solid foundation in HTML, CSS, JavaScript, WordPress, Elementor, and growing in Python
 
-💼 Freelance web developer building websites for Nigerian businesses
+💼 Freelance web developer building websites and software for individuals and businesses
 
 🧪 Internships completed: CodeAlpha, Flexisaf, DecodeLabs
 
